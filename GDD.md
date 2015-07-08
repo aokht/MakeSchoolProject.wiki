@@ -1,14 +1,14 @@
 Game Design Document
 ====
 
-# Objective
+## Objective
 
 * Fly around 3D space freely by your airplane
 * Collect coins floating in the space as much as possible
 * Reach the goal point in the space as fast as possible
 * Upgrade your airplace so that it becomes more speedy, easy to controll or obtain some special abilities
 
-# Gameplay Mechanics
+## Gameplay Mechanics
 
 * Basics
 	* Flight action game for single player
@@ -40,9 +40,9 @@ Game Design Document
 		* line arrangement of coins - you have to controll airplane sensitively to get a line of coins
 		* position of coins set - you have to fly around efficiently to get both of coins and shorter time for goal
 
-# Technical
+## Technical
 
-## Scenes
+### Scenes
 
 * Main Menu
 	* select single player mode or multiplayer mode
@@ -59,24 +59,24 @@ Game Design Document
 			* another individual scene is needed
 * User matching for multiplayer mode
 
-## Controls / Input
+### Controls / Input
 
 * Drag based airplane controls
 	* drag to right / left, airplane turns around to right / left
 	* drag to up / down, airplane turns down / up
 
-## Classes
+### Classes
 
-# MVP Milestones
+## MVP Milestones
 
-## Week 1
+### Week 1
 
-## Week 2
+### Week 2
 
-## Week 3
+### Week 3
 
-## Week 4
+### Week 4
 
-## Week 5
+### Week 5
 
-## Week 6
+### Week 6
