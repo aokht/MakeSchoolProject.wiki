@@ -22,12 +22,12 @@ Make UI for main game scene so that I can play main game loop iteratively
 * Lacked - couldn't make the controller UI, I need to think more about what a good controller UI is.
 * Longed for - comfortable airplane behavior is so difficult...
 
+##### 2.2  Tue
+* Liked - (not technical) I can talk with friends a lot today in English.
+* Learned - how to put 2D objects for UI to 3D scene (still learning)
+* Lacked - 
+* Longed for - 
 
-##### 2.2 Tue
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
 ##### 2.3 Wed
              Liked -
              Learned -
