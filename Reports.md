@@ -26,7 +26,7 @@ Make UI for main game scene so that I can play main game loop iteratively
 * Liked - (not technical) I can talk with friends a lot today in English.
 * Learned - how to put 2D objects for UI to 3D scene (still learning)
 * Lacked - 
-* Longed for - 
+* Longed for - The more I learn about cocos2d-x and 3D, the more I know that there are so many things I have to learn. but it's so fun
 
 ##### 2.3 Wed
              Liked -
