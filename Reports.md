@@ -29,10 +29,11 @@ Make UI for main game scene so that I can play main game loop iteratively
 * Longed for - The more I learn about cocos2d-x and 3D, the more I know that there are so many things I have to learn. but it's so fun
 
 ##### 2.3 Wed
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
+* Liked - I had first time to pitch my idea to Daniel, and I could have very meaningful discussion with him! He really encourage me, thank you!
+* Learned - integration with cocostudio, scene transition, sprite action
+* Lacked - 
+* Longed for - I think I should make airplane control better earlier. Because it decides my game's impression good or bad while testing.
+
 ##### 2.4 Thu
              Liked -
              Learned -
