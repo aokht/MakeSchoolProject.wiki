@@ -35,15 +35,25 @@ Make UI for main game scene so that I can play main game loop iteratively
 * Longed for - I think I should make airplane control better earlier. Because it decides my game's impression good or bad while testing.
 
 ##### 2.4 Thu
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
+* Liked - I could have user test with 3 friends!
+* Learned - how cocos2d-x creates Sprite3D objects
+* Lacked - I'm researching how to detect collides between airplane and land with cocos2d-x
+* Longed for -
+
 ##### 2.5 Fri
-             Liked -
-             Learned -
-             Lacked -
-             Longed for -
+* Liked - I had more user testing with my friends, and improve airplane control.
+* Learned - how cocos2d-x creates Sprite3D objects (still learning)
+* Lacked - how to detect collides between airplane and land with cocos2d-x (still researching)
+* Longed for -
 
 #### 3.  Week Review
-    Did you accomplish your goals for the week?  Why or why not?
+Did you accomplish your goals for the week?  Why or why not?
+
+50%
+
+* Good
+    * I've completed to make prototype of main game loop!
+    * I've shown my game to Daniel and had user testing with my friends, and then had a lot of meaningful feedbacks!
+* Bad
+    * result modal and upgrade modal are very temporary ones
+    * collision detection between airplane and land is unimplemented
