@@ -78,3 +78,10 @@ Make game scene transitions and add assets for production
 * Learned - k-d tree based multidimensional binary search, solving simultaneous linear equation by Cramer's rule
 * Lacked - 
 * Longed for -
+
+#### 7/20 (Mon)
+* Liked - In play testing, I had some friends who have not play my game yet play and got some feedbacks!
+    * they often uses both hands' thumb... how should I do ...?
+* Learned - how to search 3D models at TurboSquid
+* Lacked -
+* Longed for - how to make endless (continuous) world map...
