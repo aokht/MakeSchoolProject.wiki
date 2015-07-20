@@ -57,3 +57,24 @@ Did you accomplish your goals for the week?  Why or why not?
 * Bad
     * result modal and upgrade modal are very temporary ones
     * collision detection between airplane and land is unimplemented
+
+
+## 7/20 ~ 7/24
+#### 1. This week's plan
+Make game scene transitions and add assets for production
+
+* game scene transition (2d)
+	* Lobby - to select game mode (single player or multiplayer)
+	* Stage and Airplane Select
+* 3 of 3D stage models and airplanes for production (2d)
+	* also make arrangement of coins in the stage
+* add sounds (1d)
+
+
+#### 2. Daily Review
+##### 7/18, 7/19 (Sat, Sun)
+* Liked - I've finally completed to implement collision detection for 3D objects!
+    * https://github.com/aokht/Flight/commit/539998499c93e8cda3653b6e93641a14fd48242b
+* Learned - k-d tree based multidimensional binary search, solving simultaneous linear equation by Cramer's rule
+* Lacked - 
+* Longed for -
