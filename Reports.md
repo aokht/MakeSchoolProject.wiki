@@ -85,3 +85,9 @@ Make game scene transitions and add assets for production
 * Learned - how to search 3D models at TurboSquid
 * Lacked -
 * Longed for - how to make endless (continuous) world map...
+
+##### 7/21 (Tue)
+* Liked - I've implemented the vertex shader to draw field continuously so that now I can go forward infinitely!
+* Learned - how to implement shaders
+* Lacked -
+* Longed for - 
