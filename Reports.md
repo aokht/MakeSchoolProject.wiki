@@ -91,3 +91,9 @@ Make game scene transitions and add assets for production
 * Learned - how to implement shaders
 * Lacked -
 * Longed for - 
+
+##### 7/22 (Wed)
+* Liked - I'm trying to make fragment shader to draw field beautifully with smaller number of polygons
+* Learned - how to implement normal map by fragment shader
+* Lacked - I have to find some images for backgrounds and UIs soon...
+* Longed for - I bought a book about shader in amazon.co.jp and it'll be arrived from Japan today! I can't wait to get it!
