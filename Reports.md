@@ -97,3 +97,23 @@ Make game scene transitions and add assets for production
 * Learned - how to implement normal map by fragment shader
 * Lacked - I have to find some images for backgrounds and UIs soon...
 * Longed for - I bought a book about shader in amazon.co.jp and it'll be arrived from Japan today! I can't wait to get it!
+
+##### 7/23 (Thu)
+* Liked - 
+* Learned - 
+* Lacked - I spent almost all time to search how to solve display bug that shows polygons something wrong
+* Longed for - 
+
+##### 7/24 (Fri)
+* Liked - 
+* Learned - 
+* Lacked - I gave up to make fields continuously by shader, and put the multiple models to solve it.
+* Longed for - 
+
+#### 3.  Week Review
+Did you accomplish your goals for the week?  Why or why not?
+
+No.
+Making 3D is so difficult even I've thought that. 
+It takes a lot of time to search how to show it correctly.
+I'll catch up the delay of progress on this weekend.
