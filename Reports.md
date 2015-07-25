@@ -115,5 +115,5 @@ Did you accomplish your goals for the week?  Why or why not?
 
 No.
 Making 3D is so difficult even I've thought that. 
-It takes a lot of time to search how to show it correctly.
+It takes a lot of time to search how to show it properly.
 I'll catch up the delay of progress on this weekend.
