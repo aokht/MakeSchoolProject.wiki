@@ -119,7 +119,7 @@ It takes a lot of time to search how to show it properly.
 I'll catch up the delay of progress on this weekend.
 
 
-## 7/20 ~ 7/24
+## 7/27 ~ 7/31
 #### 1. This week's plan
 ~7/31 make multiplayer mode
 
