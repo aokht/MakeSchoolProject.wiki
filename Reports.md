@@ -123,7 +123,7 @@ I'll catch up the delay of progress on this weekend.
 #### 1. This week's plan
 ~7/31 make multiplayer mode
 
-* user name setting on lobby scene (0.5d)
+* ~~user name setting on lobby scene (0.5d)~~ -> low priority
 * matching and select user (1d)
 * network synchronized 2 player game mode (3d)
 
