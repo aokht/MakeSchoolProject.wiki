@@ -117,3 +117,22 @@ No.
 Making 3D is so difficult even I've thought that. 
 It takes a lot of time to search how to show it properly.
 I'll catch up the delay of progress on this weekend.
+
+
+## 7/20 ~ 7/24
+#### 1. This week's plan
+~7/31 make multiplayer mode
+
+* user name setting on lobby scene (0.5d)
+* matching and select user (1d)
+* network synchronized 2 player game mode (3d)
+
+total 4.5d (*1.2 = 5.4)
+
+#### 2. Daily Review
+##### 7/27 (Mon)
+
+* Liked - Thanks of Daniel's wrapper classes, I can implement network feature with Multipeer Connectivity Framework easily.
+* Learned - 
+* Lacked - 
+* Longed for - I've lost my iPod touch cable :(  so code I wrote today was completely untested ;p
