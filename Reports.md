@@ -136,3 +136,13 @@ total 4.5d (*1.2 = 5.4)
 * Learned - 
 * Lacked - 
 * Longed for - I've lost my iPod touch cable :(  so code I wrote today was completely untested ;p
+
+##### 7/28 (Tue)
+
+I had a cold and was absent from school.. :(
+
+##### 7/29 - 31
+
+I have some rendering and performance troubles and tried to fix it.
+But it took so much time and still not working well.
+In this weekend, I'll continue to try to fix, and also, think about how can I make my game up for last 2 weeks.
