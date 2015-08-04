@@ -146,3 +146,18 @@ I had a cold and was absent from school.. :(
 I have some rendering and performance troubles and tried to fix it.
 But it took so much time and still not working well.
 In this weekend, I'll continue to try to fix, and also, think about how can I make my game up for last 2 weeks.
+
+
+## 8/3 ~ 8/7
+#### 1. This week's plan
+
+#### 2. Daily Review
+
+##### 8/3 (Mon)
+
+* Liked - I fixed rendering and performance trouble, and complete to make multiplayer mode
+    * I made Sprite3DBatchNode class to draw hundreds of same objects in one call by using Instanced Drawing which is the extension of Open GL ES 2.0
+        * so now my game can't test by iOS simulator
+* Learned - OpenGL basics
+* Lacked - 
+* Longed for - I spent too much time to some technical issues and now I have few time to make it as a "game". I'll try hard to do so as I can.
