@@ -161,3 +161,11 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 * Learned - OpenGL basics
 * Lacked - 
 * Longed for - I spent too much time to some kind of technical issues and now I have few time to make it as a "game". I'll try hard to do so as I can.
+
+
+##### 8/4 (Tue)
+
+* Liked - I made title screen!
+* Learned - how to make node's animation
+* Lacked - 
+* Longed for -
