@@ -169,3 +169,18 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 * Learned - how to make node's animation
 * Lacked - 
 * Longed for -
+
+##### 8/4 (Wed)
+
+* Liked - I made backgrounds, UIs, launching screen, icons and Loading Screen
+* Learned - How to make loading screen
+* Lacked - 
+* Longed for -
+
+##### 8/5 (Thu)
+
+* Liked - I made main game UIs
+* Learned -
+* Lacked - 
+* Longed for -
+
