@@ -179,7 +179,7 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 
 ##### 8/5 (Thu)
 
-* Liked - I made main game UIs
+* Liked - I made 3 colors of Spheres and main game UI
 * Learned -
 * Lacked - 
 * Longed for -
