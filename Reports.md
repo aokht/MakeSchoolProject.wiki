@@ -194,7 +194,7 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 ##### 8/8(Sat)
 
 * Liked - Fix layout for iPad. And finally I submitted application to Apple!
-* Lacked - Taking screenshots wad terribly tough task
+* Lacked - Taking screenshots was terribly annoying task :(
 
 ##### 8/9(Sun)
 
