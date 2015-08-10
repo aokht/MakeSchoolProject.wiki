@@ -194,12 +194,15 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 ##### 8/8(Sat)
 
 * Liked - Fix layout for iPad. And finally I submitted application to Apple!
-*
 * Lacked - Taking screenshots wad terribly tough task
-* 
 
 ##### 8/9(Sun)
 
-* Liked - I made high score feature both for local(UserDefautl) and global(Leaderboard)
-*
+* Liked - I made high score feature both for local(UserDefault) and global(Leaderboard)
 * Lacked - I made 2 sandbox accounts, but only 1 (owner of the device) was appeared in the leaderboard...
+
+##### 8/10(Mon)
+
+* Liked - I did a performance tuning. Now draw call is reduced from 110 to 70, and frame rate gain from 40 to 60!
+    * also I'm making a mini-map feature
+* Longed for - I'll have practice for pitch hard!
