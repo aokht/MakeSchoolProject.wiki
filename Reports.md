@@ -200,6 +200,6 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 
 ##### 8/9(Sun)
 
-* Liked - I made high score feature both of local(UserDefautl) and global(Leaderboard)
+* Liked - I made high score feature both for local(UserDefautl) and global(Leaderboard)
 *
 * Lacked - I made 2 sandbox accounts, but only 1 (owner of the device) was appeared in the leaderboard...
