@@ -170,35 +170,35 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 * Lacked - 
 * Longed for -
 
-##### 8/4 (Wed)
+##### 8/5 (Wed)
 
 * Liked - I made backgrounds, UIs, launching screen, icons and Loading Screen
 * Learned - How to make loading screen
 * Lacked - 
 * Longed for -
 
-##### 8/5 (Thu)
+##### 8/6 (Thu)
 
 * Liked - I made 3 colors of Spheres and main game UI
 * Learned -
 * Lacked - 
 * Longed for -
 
-##### 8/6 (Fri)
+##### 8/7 (Fri)
 
 * Liked - Fixed stages. Now ready to ship 1st version!
 * Learned -
 * Lacked - 
 * Longed for -
 
-##### 8/7(Sat)
+##### 8/8(Sat)
 
 * Liked - Fix layout for iPad. And finally I submitted application to Apple!
 *
 * Lacked - Taking screenshots wad terribly tough task
 * 
 
-##### 8/8(Sun)
+##### 8/9(Sun)
 
 * Liked - I made high score feature both of local(UserDefautl) and global(Leaderboard)
 *
