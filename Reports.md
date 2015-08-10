@@ -184,3 +184,22 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 * Lacked - 
 * Longed for -
 
+##### 8/6 (Fri)
+
+* Liked - Fixed stages. Now ready to ship 1st version!
+* Learned -
+* Lacked - 
+* Longed for -
+
+##### 8/7(Sat)
+
+* Liked - Fix layout for iPad. And finally I submitted application to Apple!
+*
+* Lacked - Taking screenshots wad terribly tough task
+* 
+
+##### 8/8(Sun)
+
+* Liked - I made high score feature both of local(UserDefautl) and global(Leaderboard)
+*
+* Lacked - I made 2 sandbox accounts, but only 1 (owner of the device) was appeared in the leaderboard...
