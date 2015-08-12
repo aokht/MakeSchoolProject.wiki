@@ -206,3 +206,7 @@ In this weekend, I'll continue to try to fix, and also, think about how can I ma
 * Liked - I did a performance tuning. Now draw call is reduced from 110 to 70, and frame rate gain from 40 to 60!
     * also I'm making a mini-map feature
 * Longed for - I'll have practice for pitch hard!
+
+##### 8/11(Tue)
+
+* Longed for - I'm searching BGMs and SEs. It takes too much time...
